@@ -8,15 +8,15 @@ Just working around to find inner peace.
 
 | All Time | Last Year | Top languages (last year) |
 |----------|-----------|---------------------------|
-| 📦 **51** public repos | 🔥 **449** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2069%25) |
-| 🔥 **1,692** commits | 📝 **0** issues | ![Vim Script](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23199f4b&message=Vim%20Script%2010%25) |
+| 📦 **51** public repos | 🔥 **450** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2069%25) |
+| 🔥 **1,693** commits | 📝 **0** issues | ![Vim Script](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23199f4b&message=Vim%20Script%2010%25) |
 | 📋 **17** issues | 🔀 **14** PRs | ![Python](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%208%25) |
-| 🔀 **63** PRs | ![+743,588](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B743%2C588) lines added | ![Shell](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2389e051&message=Shell%207%25) |
-| ⭐ **57** stars | ![-36,850](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-36%2C850) lines removed | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%206%25) |
+| 🔀 **63** PRs | ![+743,593](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B743%2C593) lines added | ![Shell](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2389e051&message=Shell%207%25) |
+| ⭐ **57** stars | ![-36,855](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-36%2C855) lines removed | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%206%25) |
 
 ## 🚀 Most Active Projects (Last Year)
 
-- [nileshteji](https://github.com/nileshteji/nileshteji) - 290 commits, ![+4,291](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B4%2C291) ![-1,605](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C605)
+- [nileshteji](https://github.com/nileshteji/nileshteji) - 291 commits, ![+4,296](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B4%2C296) ![-1,610](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C610)
 - [rig](https://github.com/nileshteji/rig) - 92 commits, ![+348,644](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B348%2C644) ![-29,698](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-29%2C698)
 - [skills](https://github.com/nileshteji/skills) - 22 commits, ![+14,696](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B14%2C696) ![-4,330](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-4%2C330)
 - [pi-repo-spend](https://github.com/nileshteji/pi-repo-spend) - 13 commits, ![+1,572](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C572) ![-412](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-412)
