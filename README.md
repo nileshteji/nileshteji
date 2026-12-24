@@ -8,16 +8,16 @@ Just working around to find inner peace.
 
 | All Time | Last Year | Top languages (last year) |
 |----------|-----------|---------------------------|
-| 📦 **51** public repos | 🔥 **459** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2067%25) |
-| 🔥 **1,704** commits | 📝 **0** issues | ![Python](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%2012%25) |
-| 📋 **17** issues | 🔀 **14** PRs | ![Vim Script](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23199f4b&message=Vim%20Script%2010%25) |
-| 🔀 **63** PRs | ![+744,544](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B744%2C544) lines added | ![Shell](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2389e051&message=Shell%206%25) |
-| ⭐ **57** stars | ![-47,384](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-47%2C384) lines removed | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%205%25) |
+| 📦 **51** public repos | 🔥 **460** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2068%25) |
+| 🔥 **1,705** commits | 📝 **0** issues | ![Python](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%2011%25) |
+| 📋 **17** issues | 🔀 **14** PRs | ![Vim Script](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23199f4b&message=Vim%20Script%209%25) |
+| 🔀 **63** PRs | ![+744,549](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B744%2C549) lines added | ![Shell](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2389e051&message=Shell%206%25) |
+| ⭐ **57** stars | ![-47,389](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-47%2C389) lines removed | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%205%25) |
 
 ## 🚀 Most Active Projects (Last Year)
 
-- [nileshteji](https://github.com/nileshteji/nileshteji) - 296 commits, ![+4,324](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B4%2C324) ![-1,638](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C638)
-- [rig](https://github.com/nileshteji/rig) - 92 commits, ![+348,657](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B348%2C657) ![-29,838](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-29%2C838)
+- [nileshteji](https://github.com/nileshteji/nileshteji) - 297 commits, ![+4,329](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B4%2C329) ![-1,643](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C643)
+- [rig](https://github.com/nileshteji/rig) - 88 commits, ![+348,657](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B348%2C657) ![-29,838](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-29%2C838)
 - [nstack](https://github.com/nileshteji/nstack) - 26 commits, ![+15,606](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B15%2C606) ![-14,691](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-14%2C691)
 - [pi-repo-spend](https://github.com/nileshteji/pi-repo-spend) - 13 commits, ![+1,572](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C572) ![-412](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-412)
 - [kamkanam](https://github.com/nileshteji/kamkanam) - 9 commits, ![+1,040](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C040) ![-166](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-166)
